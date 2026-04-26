@@ -1,13 +1,24 @@
 # RimWorld Data Git Ignore
 
-# Ignore everything by default
-*
-
-# Except for Defs and Patches directories in each mod
-!*/Defs/
-!*/Defs/**
-!*/Patches/
-!*/Patches/**
+# Ignore everything in each mod directory except Defs and Patches
+Anomaly/*
+!Anomaly/Defs/
+!Anomaly/Patches/
+Biotech/*
+!Biotech/Defs/
+!Biotech/Patches/
+Core/*
+!Core/Defs/
+!Core/Patches/
+Ideology/*
+!Ideology/Defs/
+!Ideology/Patches/
+Odyssey/*
+!Odyssey/Defs/
+!Odyssey/Patches/
+Royalty/*
+!Royalty/Defs/
+!Royalty/Patches/
 
 # Also include the .gitignore file itself
 !.gitignore
