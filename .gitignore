@@ -1,0 +1,13 @@
+# RimWorld Data Git Ignore
+
+# Ignore everything by default
+*
+
+# Except for Defs and Patches directories in each mod
+!*/Defs/
+!*/Defs/**
+!*/Patches/
+!*/Patches/**
+
+# Also include the .gitignore file itself
+!.gitignore
